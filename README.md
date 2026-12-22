@@ -10,9 +10,9 @@
 - Öğrenci No: 250053422
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: berraksuozcann
-- GitHub Repo Linki: https://github.com/berraksuozcann/bpr103-odev2-api-250053422 , https://github.com/berraksuozcann/bpr103-odev2-web-250053422
-- Yayın Adresi (Ön Yüz): (GitHub Pages)
-- API Adresi: (Render)
+- GitHub Repo Linki: https://github.com/berraksuozcann/bpr103-odev2-api-250053422 
+- Yayın Adresi (Ön Yüz):https://berraksuozcann.github.io/bpr103-odev2-web-250053422/
+- API Adresi: (Render)https://mavi-dalga-api.onrender.com/
 
 ## Özellikler
 - Müşteri ve Yönetim sekmeleri
